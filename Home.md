@@ -44,7 +44,8 @@ komutu ile parola değişikliğimizi yapalım.
 
 ```
 src/main/resources/application.properties dosyasında veritabanı ayarlarımızı güncelleyelim.
-spring.datasource.username=postgres
+spring.datasource.url=jdbc:postgresql://your_database_IP:5432/your_databasename
+spring.datasource.username=your_database_username
 spring.datasource.password=your_password
 ```
 
