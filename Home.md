@@ -3,7 +3,7 @@ Welcome to the Assignment wiki!
 Spring boot ile geliştirilmiş ve ilişkisel veritabanı adreslemede Data JPA kullanılmıştır. 
 Kullanıcılar sisteme kayıt olmak için kullanıcı bilgilerini eksiksiz ve uygun şekilde doldurup sisteme login olabileceği bir uygulamadır.
 Uygulama içersinde kayıt formunda iki farklı validasyon yöntemi kullanılmıştır.
-### Javascript Kütüphanesi JQuery / Jpa Validasyonu
+### Javascript Kütüphanesi JQuery vs Jpa Validasyonu
 Uygulama istemciden gelen eksik ya da uygun olmayan veriler önyüzde jquery kütüphanesinin validayonu kullanılarak yapılmıştır. Bu sayede sunucu tarafı gereksiz/hatalı istekler ile yorulmamış olur. Fakat javascript kullanıcılar tarafından bypass edilebilir ya da kullanılan tarayıcı javascript'i desteklemeyebilir. Bu nedenle sunucu tarafında da jpa validasyonları ve regular expression ile de parola validasyonları sağlanmıştır.
 
 # Uygulamanın Çalıştırılması için Gerekli Kurulumlar
